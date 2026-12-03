@@ -1,1 +1,249 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | WanderWorld Holidays</title><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script><link rel="icon" href="assets/wave.svg"></head><body><a class="skip" href="#main">Skip to content</a><header><a class="brand" href="index.html"><svg viewBox="0 0 60 38" aria-hidden="true"><path fill="#23c2df" d="M1 26Q17 -2 36 12Q49 22 59 11Q48 28 30 19Q15 11 1 26Z"/><path fill="#0365ad" d="M1 33Q18 11 34 21Q51 30 60 17Q49 39 28 28Q14 21 1 33Z"/></svg> WanderWorld <small>Holidays</small></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu ☰</button><nav id="site-menu"><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a><details><summary>Travel guides</summary><aside><a href="visa.html">Visa Guide</a><a href="flights-hotels.html">Flights & Hotels</a><a href="offers.html">Offers & Deals</a><a href="insurance.html">Travel Insurance</a><a href="forex.html">Currency & Forex Guide</a><a href="blog.html">Travel Tips & Blog</a><a href="about.html">About & Testimonials</a></aside></details><a class="btn" href="contact.html">Enquire</a></nav></header><main id="main"><section class="intro"><h1>Booking enquiry</h1><p>Prepare your enquiry locally. Your details stay in this browser tab and no booking is submitted.</p></section><section class="wrap"><h2>Your trip</h2><form id="enquiry"><div class="fields"><label>Full name<input name="name" type="text" required maxlength="100"></label><label>Email<input name="email" type="email" required ></label><label>Phone<input name="phone" type="tel" required pattern="\+?[0-9]{7,15}" title="Use 7 to 15 digits, with an optional initial plus sign"></label><label>Departure date<input name="date" type="date" required ></label><label>Travelers<input name="people" type="number" required min="1" max="99"></label><label>Budget in INR<input name="budget" type="number" required min="1"></label><label>Destination / package<select name="place" required><option value="">Choose a trip</option><option>Thailand</option><option>Dubai</option><option>Bali</option><option>Singapore</option><option>Maldives</option><option>Vietnam</option></select></label></div><label>Message<textarea name="message" rows="3"></textarea></label><button>Preview enquiry →</button><output id="summary" aria-live="polite"></output></form></section></main><footer><strong>WanderWorld Holidays</strong><p>Travel planning studio · Concept by Divya Dubey</p><nav><a href="index.html">Home</a><a href="destinations.html">International Destinations</a><a href="packages.html">Tour Packages</a><a href="visa.html">Visa Guide</a><a href="flights-hotels.html">Flights & Hotels</a><a href="offers.html">Offers & Deals</a><a href="insurance.html">Travel Insurance</a><a href="forex.html">Currency & Forex Guide</a><a href="blog.html">Travel Tips & Blog</a><a href="about.html">About & Testimonials</a><a href="contact.html">Contact</a></nav></footer></body></html>
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | WanderWorld Holidays</title>
+    <meta name="description" content="Prepare a holiday enquiry with dates, travellers, package and budget and send it using WhatsApp or email.">
+    <meta name="author" content="Divya Dubey">
+    <meta name="theme-color" content="#0077B6">
+    <link rel="icon" type="image/svg+xml" href="images/wave.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script defer src="js/main.js"></script>
+    <script defer src="js/contact.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="preloader" aria-hidden="true">
+      <svg class="wave-logo" aria-hidden="true" viewBox="0 0 50 46"><path fill="#0077B6" d="M3 30C0 12 12 2 25 3c10 0 16 6 19 15C36 7 22 6 14 13 9 17 6 23 7 28c7-10 15-14 24-11-7 3-10 10-5 15-7-3-14-5-23-2Z"/><path fill="#00A4C4" d="M4 32c8-5 15-5 24 0 7 4 14 3 20-3-3 10-13 13-23 8-8-5-15-7-21-5Z"/><path fill="#023E8A" d="M2 38c9-6 15-5 24-1 6 3 12 4 19 1-6 6-13 7-22 2-8-4-13-5-21-2Z"/></svg>
+      <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 13 8-2 6-8 2 1-4 9 5 1 2-2 1 1-2 4-7-1-4 6-2-1 2-6-7-1Z"/></svg>
+    </div>
+    <header class="header">
+      <div class="shell nav-inner">
+        <a class="brand" href="index.html" aria-label="WanderWorld Holidays home">
+          <svg class="wave-logo" aria-hidden="true" viewBox="0 0 50 46"><path fill="#0077B6" d="M3 30C0 12 12 2 25 3c10 0 16 6 19 15C36 7 22 6 14 13 9 17 6 23 7 28c7-10 15-14 24-11-7 3-10 10-5 15-7-3-14-5-23-2Z"/><path fill="#00A4C4" d="M4 32c8-5 15-5 24 0 7 4 14 3 20-3-3 10-13 13-23 8-8-5-15-7-21-5Z"/><path fill="#023E8A" d="M2 38c9-6 15-5 24-1 6 3 12 4 19 1-6 6-13 7-22 2-8-4-13-5-21-2Z"/></svg><span>WanderWorld<small>Holidays</small></span></a>
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Holiday packages</a>
+          <details class="guide-menu">
+            <summary>Travel guides 
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div>
+              <a href="visa.html">Visa guide</a>
+              <a href="flights-hotels.html">Flights & hotels</a>
+              <a href="insurance.html">Travel insurance</a>
+              <a href="currency.html">Currency converter</a>
+              <a href="blog.html">Travel journal</a>
+            </div>
+          </details>
+          <a href="offers.html">Special offers</a>
+          <a href="about.html">About us</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn yellow" href="contact.html">Enquire now</a>
+          <button type="button" class="round menu-toggle" data-act="menu" aria-label="Open navigation">
+            <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <dialog class="drawer" aria-label="Site navigation">
+      <div class="drawer-head">
+        <a class="brand" href="index.html" aria-label="WanderWorld Holidays home">
+          <svg class="wave-logo" aria-hidden="true" viewBox="0 0 50 46"><path fill="#0077B6" d="M3 30C0 12 12 2 25 3c10 0 16 6 19 15C36 7 22 6 14 13 9 17 6 23 7 28c7-10 15-14 24-11-7 3-10 10-5 15-7-3-14-5-23-2Z"/><path fill="#00A4C4" d="M4 32c8-5 15-5 24 0 7 4 14 3 20-3-3 10-13 13-23 8-8-5-15-7-21-5Z"/><path fill="#023E8A" d="M2 38c9-6 15-5 24-1 6 3 12 4 19 1-6 6-13 7-22 2-8-4-13-5-21-2Z"/></svg><span>WanderWorld<small>Holidays</small></span></a>
+        <button type="button" class="round " data-act="close" aria-label="Close navigation">
+          <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="packages.html">Holiday packages</a>
+        <a href="visa.html">Visa guide</a>
+        <a href="flights-hotels.html">Flights & hotels</a>
+        <a href="offers.html">Special offers</a>
+        <a href="insurance.html">Travel insurance</a>
+        <a href="currency.html">Currency converter</a>
+        <a href="blog.html">Travel journal</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </dialog>
+    <main id="main" tabindex="-1">
+      <section class="banner"><span class="photo parallax" data-photo="hero.0" data-priority="high"></span>
+        <div class="shell banner-copy"><span class="overline light">Travel desk</span>
+          <h1>Let’s plan your holiday.</h1>
+          <p>Add the details that matter, then share your brief with the travel advisor of your choice.</p>
+        </div>
+        <svg class="wave" aria-hidden="true" viewBox="0 0 1440 65" preserveAspectRatio="none"><path class="foam" d="M0 31Q95 8 195 28T405 31T620 25T845 30T1080 25T1300 34T1510 15V65H0Z"/><path class="crest" d="M0 41Q93 22 190 39T405 42T625 36T846 41T1085 36T1310 45T1520 26V65H0Z"/></svg>
+      </section>
+      <section class="section ">
+        <div class="shell">
+          <div class="contact-layout">
+            <div class="panel">
+              <h2>Booking enquiry</h2>
+              <p>All fields are required except the package and message.</p>
+              <form id="enquiry" novalidate>
+                <div class="form-grid">
+                  <div class="floating">
+                    <input id="name" name="name" type="text" placeholder=" " aria-describedby="err-name" autocomplete="name" required>
+                    <label for="name">Full name</label><small class="error" id="err-name"></small>
+                  </div>
+                  <div class="floating">
+                    <input id="email" name="email" type="email" placeholder=" " aria-describedby="err-email" autocomplete="email" required>
+                    <label for="email">Email address</label><small class="error" id="err-email"></small>
+                  </div>
+                  <div class="floating">
+                    <input id="phone" name="phone" type="tel" placeholder=" " aria-describedby="err-phone" inputmode="tel" autocomplete="tel-national" required>
+                    <label for="phone">10-digit mobile number</label><small class="error" id="err-phone"></small>
+                  </div>
+                  <div class="floating">
+                    <select id="destination" name="destination" aria-describedby="err-destination" required>
+                      <option value="">Where to?</option>
+                      <option value="thailand">Thailand</option>
+                      <option value="bali">Bali</option>
+                      <option value="maldives">Maldives</option>
+                      <option value="dubai">Dubai</option>
+                      <option value="singapore">Singapore</option>
+                      <option value="vietnam">Vietnam</option>
+                    </select>
+                    <label for="destination">Destination</label><small class="error" id="err-destination"></small>
+                  </div>
+                  <div class="floating">
+                    <select id="package" name="package" aria-describedby="err-package" >
+                      <option value="">Choose later</option>
+                      <option value="thailand">Bangkok & Pattaya</option>
+                      <option value="bali">Bali Escape</option>
+                      <option value="maldives">Maldives Retreat</option>
+                      <option value="dubai">Dubai Highlights</option>
+                      <option value="singapore">Singapore Fun</option>
+                      <option value="vietnam">Vietnam Trail</option>
+                    </select>
+                    <label for="package">Preferred package</label><small class="error" id="err-package"></small>
+                  </div>
+                  <div class="floating">
+                    <input id="date" name="date" type="date" placeholder=" " aria-describedby="err-date"  required>
+                    <label for="date">Departure date</label><small class="error" id="err-date"></small>
+                  </div>
+                  <div class="floating">
+                    <input id="travellers" name="travellers" type="number" placeholder=" " aria-describedby="err-travellers" min="1" max="99" value="2" required>
+                    <label for="travellers">Number of travellers</label><small class="error" id="err-travellers"></small>
+                  </div>
+                  <div class="floating">
+                    <select id="budget" name="budget" aria-describedby="err-budget" required>
+                      <option value="">Select a range</option>
+                      <option value="under50">Below ₹50,000</option>
+                      <option value="50to75">₹50,000 – ₹75,000</option>
+                      <option value="over75">Above ₹75,000</option>
+                    </select>
+                    <label for="budget">Budget per person</label><small class="error" id="err-budget"></small>
+                  </div>
+                  <div class="floating">
+                    <textarea name="message" id="message" placeholder=" " rows="4" maxlength="2000"></textarea>
+                    <label for="message">Tell us about your trip (optional)</label><small class="error" id="err-message"></small>
+                  </div>
+                </div>
+                <button class="btn yellow" type="submit">Prepare my enquiry</button>
+              </form>
+              <div class="success" role="status" hidden>
+                <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 12 6 6L21 6"/></svg>
+                <h3>Your enquiry is ready.</h3>
+                <p>Choose a recipient in WhatsApp or email to send your travel brief.</p>
+                <div class="actions">
+                  <a id="send-wa" class="btn green" target="_blank" rel="noopener">Send via WhatsApp</a>
+                  <a id="send-email" class="btn outline">Open email draft</a>
+                  <button class="text-link" data-act="edit">Edit brief</button>
+                </div>
+              </div>
+            </div>
+            <aside class="contact-aside">
+              <div class="panel"><span class="overline">WanderWorld Holidays</span>
+                <h2>Contact &amp; location</h2>
+                <p>Online travel-planning studio by Divya Dubey, India.</p>
+                <dl class="facts">
+                  <div>
+                    <dt>Office visits</dt>
+                    <dd>Online enquiries only. Street address awaiting confirmation.</dd>
+                  </div>
+                  <div>
+                    <dt>Phone & email</dt>
+                    <dd>Direct business contact details have yet to be published.</dd>
+                  </div>
+                </dl>
+                <h3>Share this page</h3>
+                <div class="social">
+                  <a data-share="wa" class="social-wa" href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">
+                    <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 18.2 3 22l4.1-1.2A9.5 9.5 0 1 0 4.2 18.2Z"/><path d="M8 7c-2 1 1 6 4 8 2 1 4 2 5 0l-3-2-1 1c-2-1-3-2-4-4l1-1Z"/></svg></a>
+                  <a data-share="fb" class="social-fb" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">
+                    <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M14 22v-9h3l.5-3H14V8c0-1 .3-2 2-2h1.7V3.2C17 3.1 16 3 15 3c-3 0-5 2-5 5v2H7v3h3v9Z"/></svg></a>
+                  <a data-share="pinterest" class="social-pinterest" href="https://www.pinterest.com/pin/create/button/" target="_blank" rel="noopener noreferrer" aria-label="Share on Pinterest">
+                    <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21 11 9m-1 7c1 3 7 2 8-2 3-10-10-11-13-4-1 2-1 4 1 6"/></svg></a>
+                </div>
+              </div>
+              <iframe title="Map showing India, the travel desk’s service region" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=India&amp;t=&amp;z=4&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <svg class="wave" aria-hidden="true" viewBox="0 0 1440 65" preserveAspectRatio="none"><path class="foam" d="M0 31Q95 8 195 28T405 31T620 25T845 30T1080 25T1300 34T1510 15V65H0Z"/><path class="crest" d="M0 41Q93 22 190 39T405 42T625 36T846 41T1085 36T1310 45T1520 26V65H0Z"/></svg>
+      <div class="shell foot-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="WanderWorld Holidays home">
+            <svg class="wave-logo" aria-hidden="true" viewBox="0 0 50 46"><path fill="#0077B6" d="M3 30C0 12 12 2 25 3c10 0 16 6 19 15C36 7 22 6 14 13 9 17 6 23 7 28c7-10 15-14 24-11-7 3-10 10-5 15-7-3-14-5-23-2Z"/><path fill="#00A4C4" d="M4 32c8-5 15-5 24 0 7 4 14 3 20-3-3 10-13 13-23 8-8-5-15-7-21-5Z"/><path fill="#023E8A" d="M2 38c9-6 15-5 24-1 6 3 12 4 19 1-6 6-13 7-22 2-8-4-13-5-21-2Z"/></svg><span>WanderWorld<small>Holidays</small></span></a>
+          <p>Independent travel planning for Indian travellers.<br>Created by Divya Dubey.</p>
+          <div class="social">
+            <a data-share="wa" class="social-wa" href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 18.2 3 22l4.1-1.2A9.5 9.5 0 1 0 4.2 18.2Z"/><path d="M8 7c-2 1 1 6 4 8 2 1 4 2 5 0l-3-2-1 1c-2-1-3-2-4-4l1-1Z"/></svg></a>
+            <a data-share="fb" class="social-fb" href="https://www.facebook.com/sharer/sharer.php" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M14 22v-9h3l.5-3H14V8c0-1 .3-2 2-2h1.7V3.2C17 3.1 16 3 15 3c-3 0-5 2-5 5v2H7v3h3v9Z"/></svg></a>
+            <a data-share="pinterest" class="social-pinterest" href="https://www.pinterest.com/pin/create/button/" target="_blank" rel="noopener noreferrer" aria-label="Share on Pinterest">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21 11 9m-1 7c1 3 7 2 8-2 3-10-10-11-13-4-1 2-1 4 1 6"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Holiday packages</a>
+            <a href="offers.html">Special offers</a>
+            <a href="about.html">About us</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Travel desk</h2>
+          <nav>
+            <a href="visa.html">Visa guide</a>
+            <a href="flights-hotels.html">Flights & hotels</a>
+            <a href="insurance.html">Travel insurance</a>
+            <a href="currency.html">Currency converter</a>
+            <a href="blog.html">Travel journal</a>
+          </nav>
+        </div>
+        <div>
+          <h2>Postcards by email</h2>
+          <p>Prepare a request for destination notes and new itineraries.</p>
+          <form class="newsletter" novalidate>
+            <label class="sr" for="news-email">Email address</label>
+            <input type="email" id="news-email" name="email" autocomplete="email" placeholder="Your email address" required>
+            <button aria-label="Prepare newsletter request">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></button>
+          </form>
+          <p class="small news-status" role="status"></p>
+        </div>
+      </div>
+      <div class="shell foot-bottom"><span>© WanderWorld Holidays · Divya Dubey</span>
+        <a href="contact.html">Contact the travel desk</a>
+      </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" pathLength="1"/></svg>
+      <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></button>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,392 @@
+/* Motion uses opacity or transforms. Layout effects animate measured content with FLIP. */
+@keyframes loader-away {
+  to {
+    opacity:0;
+    visibility:hidden;
+  }
+
+}
+
+@keyframes drift {
+  from {
+    transform:translate(-10px,5px);
+  }
+
+  to {
+    transform:translate(18px,-3px);
+  }
+
+}
+
+@keyframes burn {
+  from {
+    transform:scale(1) translateX(0);
+  }
+
+  to {
+    transform:scale(1.15) translateX(-1.1%);
+  }
+
+}
+
+@keyframes slide-up {
+  from {
+    opacity:0;
+    transform:translateY(13px);
+  }
+
+  to {
+    opacity:1;
+    transform:none;
+  }
+
+}
+
+@keyframes underline {
+  from {
+    transform:scaleX(0);
+  }
+
+  to {
+    transform:scaleX(1);
+  }
+
+}
+
+@keyframes roll {
+  to {
+    transform:translateX(-100%);
+  }
+
+}
+
+@keyframes wave-glide {
+  from {
+    transform:translateX(-.8%);
+  }
+
+  to {
+    transform:translateX(.8%);
+  }
+
+}
+
+@keyframes bounce {
+  50% {
+    transform:translateY(-4px);
+  }
+
+}
+
+@keyframes pulse {
+  50% {
+    transform:scale(1.04);
+  }
+
+}
+
+@keyframes flip {
+  from {
+    transform:rotateX(-70deg);
+    opacity:.35;
+  }
+
+  to {
+    transform:none;
+    opacity:1;
+  }
+
+}
+
+@keyframes shake {
+  20%,60% {
+    transform:translateX(-3px);
+  }
+
+  40%,80% {
+    transform:translateX(3px);
+  }
+
+}
+
+@keyframes spin {
+  to {
+    transform:rotate(360deg);
+  }
+
+}
+
+@keyframes drawer-in {
+  from {
+    transform:translateX(100%);
+  }
+
+  to {
+    transform:none;
+  }
+
+}
+
+@keyframes entry {
+  from {
+    opacity:0;
+  }
+
+  to {
+    opacity:1;
+  }
+
+}
+
+main {
+  animation:entry .34s both;
+}
+
+.leaving main {
+  opacity:0;
+  transition:opacity .14s;
+}
+
+.preloader .icon,.sky-motion>.icon,.sky-motion i {
+  animation:drift 9s ease-in-out infinite alternate;
+}
+
+.preloader .icon {
+  animation-duration:.38s;
+}
+
+.hero-slide.active .hero-photo img {
+  animation:burn var(--burn) linear both;
+}
+
+.hero-slide:not(.active) .hero-copy {
+  opacity:0;
+  transition:opacity .16s;
+}
+
+.hero-slide.active .hero-copy>* {
+  animation:slide-up .65s var(--ease) both;
+}
+
+.hero-slide.active .hero-copy h1,.hero-slide.active .hero-copy h2 {
+  animation-delay:.12s;
+}
+
+.hero-slide.active .hero-copy .sun-line {
+  transform-origin:left;
+  animation:underline .7s .24s both;
+}
+
+.hero-slide.active .hero-copy p {
+  animation-delay:.27s;
+}
+
+.hero-slide.active .hero-copy .btn {
+  animation-delay:.38s;
+}
+
+.hero>.wave {
+  animation:wave-glide 7s ease-in-out infinite alternate;
+}
+
+.hero .dots [aria-current=true] span {
+  animation:underline 6s linear both;
+}
+
+.hero.on-hold .dots span,.hero.on-hold .hero-photo img {
+  animation-play-state:paused;
+}
+
+.btn::after {
+  content:"";
+  position:absolute;
+  inset:-30% 100% -30% -40%;
+  background:linear-gradient(110deg,transparent,rgba(255,255,255,.35),transparent);
+  transform:skewX(-17deg);
+  pointer-events:none;
+}
+
+.btn:hover::after {
+  transform:translateX(350%) skewX(-17deg);
+  transition:transform .7s;
+}
+
+.desktop-nav>a::after {
+  content:"";
+  height:2px;
+  background:var(--sun);
+  position:absolute;
+  bottom:-7px;
+  left:0;
+  right:0;
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform var(--quick);
+}
+
+.desktop-nav>a:hover::after,.desktop-nav>a[aria-current]::after {
+  transform:none;
+}
+
+.drawer[open] {
+  animation:drawer-in .28s var(--ease);
+}
+
+.drawer[open] nav a {
+  animation:slide-up .28s both;
+}
+
+.drawer nav a:nth-child(2n) {
+  animation-delay:.05s;
+}
+
+.drawer nav a:nth-child(n+5) {
+  animation-delay:.09s;
+}
+
+.drawer nav a:nth-child(n+8) {
+  animation-delay:.13s;
+}
+
+.photo:not(.ready)::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);
+  animation:shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  from {
+    transform:translateX(-100%);
+  }
+
+  to {
+    transform:translateX(100%);
+  }
+
+}
+
+.motion-ready .reveal:not(.seen) {
+  opacity:0;
+  transform:translateY(13px);
+}
+
+.motion-ready .fade-left:not(.seen) {
+  transform:translateX(-18px);
+}
+
+.motion-ready .fade-right:not(.seen) {
+  transform:translateX(18px);
+}
+
+.motion-ready .zoom-in:not(.seen) {
+  transform:scale(.97);
+}
+
+.reveal {
+  transition:transform .55s var(--ease),opacity .55s;
+}
+
+.reveal:nth-child(3n+2) {
+  transition-delay:.06s;
+}
+
+.reveal:nth-child(3n) {
+  transition-delay:.12s;
+}
+
+.steps:not(.seen)::before {
+  transform:scaleX(0);
+}
+
+.steps.seen::before {
+  animation:underline 1s both;
+}
+
+.feature:hover>.icon {
+  animation:bounce .4s;
+}
+
+.popular-badge {
+  animation:pulse 2.6s infinite;
+}
+
+.timer b.flip {
+  animation:flip .35s;
+}
+
+.marquee>div {
+  animation:roll 32s linear infinite;
+}
+
+.marquee:hover>div {
+  animation-play-state:paused;
+}
+
+.error:not(:empty) {
+  animation:shake .3s;
+}
+
+.success:not([hidden])>.icon {
+  animation:slide-up .35s;
+}
+
+.busy::before {
+  content:"";
+  border:2px solid currentColor;
+  border-right-color:transparent;
+  border-radius:50%;
+  width:15px;
+  height:15px;
+  animation:spin .7s linear infinite;
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.001ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.001ms!important;
+    scroll-behavior:auto!important;
+  }
+
+  .preloader {
+    display:none;
+  }
+
+  .reveal,.motion-ready .reveal {
+    opacity:1!important;
+    transform:none!important;
+  }
+
+  .hero .dots span,.sky-motion {
+    display:none!important;
+  }
+
+  .hero-slide.active .hero-photo img {
+    transform:none!important;
+  }
+
+  .photo img {
+    transition:none;
+  }
+
+  .marquee {
+    width:100%;
+    justify-content:center;
+  }
+
+  .marquee>div:first-child {
+    justify-content:center;
+    flex-wrap:wrap;
+  }
+
+  .marquee>div:nth-child(2) {
+    display:none;
+  }
+
+  .parallax {
+    transform:none!important;
+  }
+
+}
