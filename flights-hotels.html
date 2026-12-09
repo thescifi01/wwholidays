@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
     <script defer src="js/main.js"></script>
+    <script defer src="js/flights.js"></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -77,6 +78,34 @@
           <p>Compare sample flight budgets and hotel categories before you choose a package.</p>
         </div>
         <svg class="wave" aria-hidden="true" viewBox="0 0 1440 65" preserveAspectRatio="none"><path class="foam" d="M0 31Q95 8 195 28T405 31T620 25T845 30T1080 25T1300 34T1510 15V65H0Z"/><path class="crest" d="M0 41Q93 22 190 39T405 42T625 36T846 41T1085 36T1310 45T1520 26V65H0Z"/></svg>
+      </section>
+      <section class="section tint" aria-labelledby="travel-search-title">
+        <div class="shell">
+          <div class="section-title">
+            <div><h2 id="travel-search-title">Search flights and stays</h2>
+              <p>Build a trip search and continue with an external travel provider, or send the details to our enquiry form.</p></div>
+          </div>
+          <form id="travel-search" class="panel form-grid">
+            <label>From city or airport
+              <input name="origin" type="text" autocomplete="address-level2" placeholder="e.g. Prayagraj or DEL" required maxlength="80">
+            </label>
+            <label>Destination
+              <input name="destination" type="text" list="travel-destinations" placeholder="e.g. Bangkok, Thailand" required maxlength="100">
+              <datalist id="travel-destinations">
+                <option value="Bangkok, Thailand"><option value="Bali, Indonesia"><option value="Dubai, UAE">
+                <option value="Singapore"><option value="Maldives"><option value="Hanoi, Vietnam">
+              </datalist>
+            </label>
+            <label>Departure date
+              <input name="departure" type="date" required>
+            </label>
+            <label>Travellers
+              <input name="travellers" type="number" min="1" max="20" value="2" required>
+            </label>
+            <div><button class="btn yellow" type="submit">Search travel options</button></div>
+            <div id="travel-search-status" class="small" role="status" aria-live="polite"></div>
+          </form>
+        </div>
       </section>
       <section class="section ">
         <div class="shell">
