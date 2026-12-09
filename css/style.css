@@ -1812,9 +1812,12 @@ tbody tr:hover {
 #toast {
   position:fixed;
   z-index:110;
-  bottom:18px;
+  top:calc(env(safe-area-inset-top, 0px) + 84px);
+  bottom:auto;
   left:50%;
-  transform:translate(-50%,15px);
+  width:max-content;
+  max-width:min( calc(100vw - 2rem), 34rem );
+  transform:translate(-50%,-15px);
   padding:.7rem 1.2rem;
   background:var(--night);
   color:white;
